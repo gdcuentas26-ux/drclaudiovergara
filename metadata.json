@@ -1,0 +1,6 @@
+{
+  "name": "Dr. Claudio Vergara — Odontólogo",
+  "description": "Landing page profesional para el consultorio odontológico del Dr. Claudio Vergara en Rosario, Argentina. Especialista en endodoncia, periodoncia, estética dental y ATM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
